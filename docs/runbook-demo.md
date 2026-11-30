@@ -8,7 +8,7 @@ y pegar tal cual. Sigue el orden de arriba hacia abajo.
 Todos los comandos se corren desde la raíz del repositorio. Empieza siempre con:
 
 ```bash
-cd /Users/jorge/Documents/Escuela/SIA/Proyecto_Final
+cd <repo-root>
 ```
 
 Usuarios y para qué se usan:

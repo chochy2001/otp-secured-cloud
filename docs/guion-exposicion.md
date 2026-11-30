@@ -126,7 +126,7 @@ Regla: la demo ocurre al final de las diapositivas. No se clona en vivo; el repo
 Comandos principales:
 
 ```bash
-cd /Users/jorge/Documents/Escuela/SIA/Proyecto_Final
+cd <repo-root>
 ./scripts/bootstrap.sh --no-build --skip-tests
 ./scripts/owncloud-login-verify.sh usuario.desarrollo2
 ./scripts/owncloud-share-verify.sh usuario.desarrollo3 usuario.seguridad1
