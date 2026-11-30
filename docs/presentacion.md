@@ -513,7 +513,7 @@ La demo se hace **después de terminar las diapositivas**.
 No clonamos en vivo. El repositorio ya está en la laptop.
 
 ```bash
-cd /Users/jorge/Documents/Escuela/SIA/Proyecto_Final
+cd <repo-root>
 ./scripts/bootstrap.sh --no-build
 ./scripts/owncloud-login-verify.sh usuario.desarrollo2
 ./scripts/owncloud-share-verify.sh usuario.desarrollo3 usuario.seguridad1
